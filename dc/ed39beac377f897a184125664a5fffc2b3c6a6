@@ -1,0 +1,105 @@
+assets/CREDITS.md
+  s_41c0e06cec717c::t_97015f2dc2bd34 1-30
+assets/img/qr_github.svg
+  s_41c0e06cec717c::t_4ea4d1fea01ae0 1
+index.html
+  s_41c0e06cec717c::t_35e27f3405e8d1 1-36
+slides.md
+  s_41c0e06cec717c::t_1c4acaa4ee4660 1-1117
+theme.css
+  s_41c0e06cec717c::t_13c7852fa492fb 1-108
+vendor/LICENSE-reveal.js
+  s_41c0e06cec717c::t_220fa68c068e71 1-19
+vendor/PATCHES.md
+  s_41c0e06cec717c::t_ed3a6f54f47943 1-7
+vendor/dist/reset.css
+  s_41c0e06cec717c::t_f4dc58eb75ab4b 1-30
+vendor/dist/reveal.css
+  s_41c0e06cec717c::t_04dc9fb725902a 1-8
+vendor/dist/reveal.esm.js
+  s_41c0e06cec717c::t_72939aeba36867 1-9
+vendor/dist/reveal.esm.js.map
+  s_41c0e06cec717c::t_2db07825690c6b 1
+vendor/dist/reveal.js
+  s_41c0e06cec717c::t_b1bd713bf4b1c9 1-9
+vendor/dist/reveal.js.map
+  s_41c0e06cec717c::t_0c41556b47d6a5 1
+vendor/dist/theme/beige.css
+  s_41c0e06cec717c::t_c4e51e99dbb6d3 1-366
+vendor/dist/theme/black-contrast.css
+  s_41c0e06cec717c::t_668c4ce3a763ce 1-362
+vendor/dist/theme/black.css
+  s_41c0e06cec717c::t_486d3812795340 1-359
+vendor/dist/theme/blood.css
+  s_41c0e06cec717c::t_ee7fd458ba2f23 1-392
+vendor/dist/theme/dracula.css
+  s_41c0e06cec717c::t_bed8c6b6717976 1-385
+vendor/dist/theme/fonts/league-gothic/LICENSE
+  s_41c0e06cec717c::t_545f0859bafb47 1-2
+vendor/dist/theme/fonts/league-gothic/league-gothic.css
+  s_41c0e06cec717c::t_2cc7be54fa323b 1-10
+vendor/dist/theme/fonts/source-sans-pro/LICENSE
+  s_41c0e06cec717c::t_5c2a3944f0b200 1-45
+vendor/dist/theme/fonts/source-sans-pro/source-sans-pro.css
+  s_41c0e06cec717c::t_fdc53a105a01d7 1-39
+vendor/dist/theme/league.css
+  s_41c0e06cec717c::t_d53b551d3b3c53 1-368
+vendor/dist/theme/moon.css
+  s_41c0e06cec717c::t_028e27457a0989 1-362
+vendor/dist/theme/night.css
+  s_41c0e06cec717c::t_bd261d04045327 1-360
+vendor/dist/theme/serif.css
+  s_41c0e06cec717c::t_98af4078941040 1-363
+vendor/dist/theme/simple.css
+  s_41c0e06cec717c::t_8012a8498a72cf 1-362
+vendor/dist/theme/sky.css
+  s_41c0e06cec717c::t_c3b262de7a23ee 1-370
+vendor/dist/theme/solarized.css
+  s_41c0e06cec717c::t_6ce6188e93cfdf 1-363
+vendor/dist/theme/white-contrast.css
+  s_41c0e06cec717c::t_06772123daaf37 1-362
+vendor/dist/theme/white.css
+  s_41c0e06cec717c::t_f86b7145cb7d78 1-359
+vendor/dist/theme/white_contrast_compact_verbatim_headers.css
+  s_41c0e06cec717c::t_74f604410ba05d 1-360
+vendor/plugin/highlight/highlight.esm.js
+  s_41c0e06cec717c::t_ad683b995b92a2 1-5
+vendor/plugin/highlight/highlight.js
+  s_41c0e06cec717c::t_7d47f3fdd29cb1 1-5
+vendor/plugin/highlight/monokai.css
+  s_41c0e06cec717c::t_fd2575dfbfc27e 1-71
+vendor/plugin/highlight/plugin.js
+  s_41c0e06cec717c::t_06031e29af5d4b 1-439
+vendor/plugin/highlight/zenburn.css
+  s_41c0e06cec717c::t_5a6640db2bd5f4 1-80
+vendor/plugin/markdown/markdown.esm.js
+  s_41c0e06cec717c::t_9c43b716912556 1-7
+vendor/plugin/markdown/markdown.js
+  s_41c0e06cec717c::t_82a28547f1d83a 1-7
+vendor/plugin/markdown/plugin.js
+  s_41c0e06cec717c::t_c63c1a3da2d3e5 1-491
+vendor/plugin/notes/notes.esm.js
+  s_41c0e06cec717c::t_20cac14ec5af24 1
+vendor/plugin/notes/notes.js
+  s_41c0e06cec717c::t_ce100967d75711 1
+vendor/plugin/notes/plugin.js
+  s_41c0e06cec717c::t_370429f3f7aaa9 1-267
+vendor/plugin/notes/speaker-view.html
+  s_41c0e06cec717c::t_c418710222fb60 1-899
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "dced39beac377f897a184125664a5fffc2b3c6a6",
+  "prompts": {},
+  "sessions": {
+    "s_41c0e06cec717c": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "cfa20043-6f2a-4b07-8d50-45d4f57f1f8b",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Alexander Adam <alexander.adam@vade.io>"
+    }
+  }
+}
