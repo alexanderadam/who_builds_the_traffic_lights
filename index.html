@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <link rel="icon" href="data:,">
+  <title>Who Builds the Traffic Lights?</title>
+  <link rel="stylesheet" href="vendor/dist/reset.css">
+  <link rel="stylesheet" href="vendor/dist/reveal.css">
+  <link rel="stylesheet" href="vendor/dist/theme/white.css">
+  <link rel="stylesheet" href="vendor/plugin/highlight/monokai.css">
+  <link rel="stylesheet" href="theme.css">
+</head>
+<body>
+  <div class="reveal">
+    <div class="slides">
+      <section data-markdown="slides.md"
+               data-separator="^\n---\n$"
+               data-separator-vertical="^\n--\n$"
+               data-separator-notes="^Note:"></section>
+    </div>
+  </div>
+  <script src="vendor/dist/reveal.js"></script>
+  <script src="vendor/plugin/markdown/markdown.js"></script>
+  <script src="vendor/plugin/highlight/highlight.js"></script>
+  <script>
+    Reveal.initialize({
+      width: 1920, height: 1080, margin: 0.04,
+      hash: true, controls: false, progress: true, slideNumber: 'c/t',
+      transition: 'fade', backgroundTransition: 'none',
+      plugins: [RevealMarkdown, RevealHighlight]
+    });
+  </script>
+</body>
+</html>

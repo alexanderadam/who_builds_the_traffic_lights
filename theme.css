@@ -1,0 +1,122 @@
+/* Plain, high contrast, big type. 16:9 at 1920x1080 (set in index.html). Works in light rooms. */
+:root {
+  --ink: #1d1d1b; --paper: #fff; --muted: #555553;  /* ink 16.9:1, muted 7.5:1 on white */
+  --hl: #009ee2;       /* vade.io blue, 3.0:1 on white: shapes, bars, underlines only. 5.6:1 on ink */
+  --hl-text: #005d85;  /* same hue as text on white, 7.2:1 */
+  --stop: #c4141c;     /* "wrong" red, only the fake-quote stamp. 6.1:1 on white */
+}
+.reveal { font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; color: var(--ink); font-size: 52px; font-weight: 400; line-height: 1.3; }
+/* blue is the signal, links stay ink (reveal's white theme makes them blue) */
+.reveal a, .reveal a:hover { color: inherit; text-decoration: underline; }
+.reveal strong, .reveal mark { font-weight: 700; color: inherit; background: none; box-shadow: inset 0 -0.14em 0 var(--hl); }
+.reveal .progress { color: var(--hl); height: 10px; }
+.reveal .progress span { background: var(--hl); }
+.reveal ::selection { background: var(--hl); color: var(--paper); }
+.reveal-viewport { background: var(--paper); }
+.reveal h1, .reveal h2, .reveal h3 { font-family: inherit; text-transform: none; color: var(--ink); font-weight: 700; letter-spacing: -0.02em; line-height: 1.15; }
+.reveal h1 { font-size: 2.3em; }
+.reveal h2 { font-size: 1.6em; }
+.reveal h3 { font-size: 1.1em; color: var(--muted); }
+.reveal .slides section { text-align: left; }
+.reveal .slides section.center-text, .reveal .slides section[data-state~="title"] { text-align: center; }
+.reveal ul, .reveal ol { display: block; }
+.reveal li { margin: 0.25em 0; }
+.reveal table { font-size: 0.6em; border-collapse: collapse; }
+.reveal table th, .reveal table td { border: 2px solid var(--ink); padding: 0.3em 0.6em; }
+.reveal table th { background: var(--ink); color: var(--paper); }
+.reveal table tbody tr:last-child th, .reveal table tbody tr:last-child td { border-bottom: 2px solid var(--ink); }
+.reveal img { max-height: 720px; border: 0; box-shadow: none; }
+.reveal .big { font-size: 3.2em; font-weight: 700; line-height: 1.05; }
+.reveal .huge { font-size: 6em; font-weight: 800; line-height: 1; color: var(--hl-text); }
+.reveal .muted { color: var(--muted); }
+
+/* source footer, short cite, every factual slide. 28px min. Hangs under the content block (sections are vertically centred, so a fixed bottom offset is not possible) */
+.reveal .source { position: absolute; left: 0; right: 0; top: 100%; margin: 1.2em 0 0; font-size: 28px; line-height: 1.25; color: var(--muted); text-align: left; }
+.reveal .source a { color: var(--muted); }
+
+/* photo behind text: white scrim so black text stays readable. <!-- .slide: class="scrim" ... --> */
+.reveal .slides section.scrim h2, .reveal .slides section.scrim .source { background: rgba(255, 255, 255, 0.9); padding: 0.15em 0.5em; display: inline-block; }
+.reveal .slides section.scrim .source { padding: 0.1em 0.4em; right: auto; max-width: 1700px; }
+
+/* big numbers: keep long ones on one line inside the 1920px slide */
+.reveal .huge.long { font-size: 3.6em; }
+
+/* running gag: fake quote with a stamp */
+.reveal .fake-quote { font-size: 1.3em; font-style: italic; border-left: 10px solid var(--hl); padding-left: 1em; position: relative; margin-bottom: 1.8em; }
+.reveal .fake-quote .translation { font-size: 0.65em; font-style: normal; color: var(--muted); }
+.reveal .stamp { display: inline-block; transform: rotate(-6deg); border: 6px solid var(--stop); color: var(--stop);
+  padding: 0.1em 0.5em; font-weight: 800; font-size: 0.9em; text-transform: uppercase; letter-spacing: 0.04em;
+  position: absolute; right: 0; bottom: -1.4em; opacity: 0.9; }
+
+/* own mock, not a screenshot of any real product */
+.reveal .purple-mock { width: 1100px; height: 600px; border-radius: 28px; display: flex; flex-direction: column;
+  align-items: center; justify-content: center; color: #fff; margin: 0 auto;
+  background: linear-gradient(135deg, #6a11cb 0%, #2575fc 60%, #b721ff 100%); }
+.reveal .purple-mock b { font-size: 1.6em; }
+
+/* shareable line: one short line, alone, very large. Use <!-- .slide: class="quote" --> */
+.reveal .slides section.quote { text-align: center; display: flex !important; flex-direction: column; justify-content: center; height: 1080px !important; top: 0 !important; }
+.reveal .slides section.quote p { font-size: 2.3em; font-weight: 800; line-height: 1.12; margin: 0 auto; max-width: 1500px; }
+
+/* footer slot for the handle, shown on quote slides only. Slides URL joins it once there is one */
+.reveal .slides section.quote::after { content: "@alexanderadam@ruby.social"; position: absolute; left: 0; right: 0; bottom: 100px;
+  font-size: 28px; color: var(--muted); text-align: center; }
+/* blue square from the vade.io mark before the handle: a background box, the text stays ink-grey */
+.reveal .slides section.quote::after { left: 50%; right: auto; transform: translateX(-50%); white-space: nowrap; padding-left: 44px;
+  background: linear-gradient(var(--hl), var(--hl)) no-repeat left center / 26px 26px; }
+
+/* vade.io pixel cluster (6 of the logo squares, no wordmark). Only on the photographed slides: <!-- .slide: class="cover" --> and class="closing" */
+.reveal .slides section.cover::before, .reveal .slides section.closing::before { content: ""; display: block; width: 120px; height: 120px;
+  margin: 0 auto 0.6em; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 3 3'%3E%3Cg shape-rendering='crispEdges'%3E%3Crect x='1' width='1' height='1' fill='%23941b80'/%3E%3Crect x='2' width='1' height='1' fill='%23e32213'/%3E%3Crect y='1' width='1' height='1' fill='%2393c01f'/%3E%3Crect x='2' y='1' width='1' height='1' fill='%23e5007e'/%3E%3Crect y='2' width='1' height='1' fill='%23009ee2'/%3E%3Crect x='1' y='2' width='1' height='1' fill='%23ffec00'/%3E%3C/g%3E%3C/svg%3E") center / contain no-repeat; }
+/* closing slide has no spare height: cluster sits in the top right corner instead of above the headline */
+.reveal .slides section.closing::before { position: absolute; top: 0; right: 0; width: 100px; height: 100px; margin: 0; }
+
+/* two photos side by side, e.g. red and green Ampelmännchen */
+.reveal .pair { display: flex; gap: 40px; justify-content: center; margin: 0.4em 0; }
+.reveal .pair img { height: 460px; margin: 0; border-radius: 8px; }
+
+/* brand guessing slide: each click strikes the car brand and shows the AI name */
+.reveal .brands p { font-size: 1.4em; margin: 0.35em 0; }
+.reveal .fragment.strike.visible { text-decoration: line-through; color: var(--muted); }
+.reveal .brands .ai { font-weight: 800; margin-left: 0.7em; }
+.reveal .brands .ai::before { content: "\2192\00a0"; }
+
+/* closing slide: QR beside contact links */
+.reveal .contact { display: flex; align-items: center; justify-content: center; gap: 60px; margin: 0.8em 0 0; }
+.reveal .contact img { width: 640px; height: 640px; margin: 0; flex: none; box-shadow: none; }
+.reveal .contact ul { list-style: none; margin: 0; padding: 0; text-align: left; font-size: 0.8em; }
+.reveal .contact li { margin: 0.4em 0; }
+.reveal .contact p { text-align: left; font-size: 0.7em; margin: 0.8em 0 0; line-height: 1.5; }
+.reveal .contact > div { text-align: left; }
+
+/* 2026 traffic jam mock (opener beat two): own CSS, no vendor names or logos */
+.reveal section.jam2026 h2 { color: #fff; text-align: center; }
+.reveal .jam-mock { width: 1700px; margin: 0.5em auto 0; }
+.reveal .jam-term { width: 100%; box-sizing: border-box; margin: 0; padding: 28px 36px; background: #2a2a2a; border-radius: 20px;
+  font: 30px/1.45 "SF Mono", Menlo, Consolas, monospace; color: #ddd; box-shadow: none; white-space: pre; }
+.reveal .jam-term .r { color: #ff5f56; }
+.reveal .jam-term .o { color: #ffa940; }
+/* status page card, Statuspage look (own CSS, generic label, no logos) */
+.reveal .jam-status { margin-top: 28px; padding: 26px 40px 22px; background: #FAF9F5; color: #141413; border-radius: 16px; font-size: 32px;
+  font-family: "proxima-nova", "Helvetica Neue", Helvetica, Arial, sans-serif; }
+.reveal .jam-row { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 14px; font-weight: 600; }
+.reveal .jam-row b { color: #E04343; font-weight: 600; }
+.reveal .jam-barwrap { position: relative; }
+.reveal .jam-bars { display: flex; gap: 5px; height: 72px; }
+.reveal .jam-bars i { flex: 1; background: #76AD2A; border-radius: 1px; }
+.reveal .jam-bars i.y { background: #FAA72A; }
+.reveal .jam-bars i.o { background: #E86235; }
+.reveal .jam-bars i.r { background: #E04343; }
+.reveal .jam-cap { display: flex; align-items: center; gap: 20px; color: #87867F; margin-top: 14px; font-size: 28px; }
+.reveal .jam-cap hr { flex: 1; border: 0; border-top: 2px solid #DEDCD1; margin: 0; }
+.reveal .jam-pop { position: absolute; top: 172px; right: -20px; width: 720px; box-sizing: border-box; padding: 20px 0 22px; z-index: 5;
+  background: #fff; color: #141413; border: 2px solid #DEDCD1; border-radius: 12px; box-shadow: 0 10px 36px rgba(0, 0, 0, 0.35); font-size: 30px; line-height: 1.3; }
+.reveal .jam-pop::before { content: ""; position: absolute; top: -13px; right: 18px; width: 22px; height: 22px; background: #fff;
+  border-left: 2px solid #DEDCD1; border-top: 2px solid #DEDCD1; transform: rotate(45deg); }
+.reveal .jam-pop .d { display: block; padding: 0 26px 12px; }
+.reveal .jam-pop .st { display: flex; align-items: center; gap: 14px; padding: 10px 26px; background: rgba(222, 220, 209, 0.3); }
+.reveal .jam-pop .st .x { color: #E04343; }
+.reveal .jam-pop .st em { margin-left: auto; font-style: normal; color: #141413; }
+.reveal .jam-pop small { display: block; padding: 16px 26px 0; font-size: 22px; font-weight: 700; letter-spacing: 0.08em; color: #87867F; }
+.reveal .jam-pop .rel { padding: 4px 26px 0; }
+.reveal .gloss { font-size: 0.6em; font-style: italic; color: var(--muted); margin-top: 0.2em; }
